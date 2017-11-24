@@ -1,3 +1,3 @@
 Welcome to the catalogueService wiki!
 
-![fggffg](./images/customer-dependencies.svg)
+![fggffg](./customer-dependencies.svg)
