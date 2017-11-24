@@ -1,4 +1,7 @@
 Welcome to the catalogueService wiki!
+![Alt text](./controllers_brief.svg)
+<img src="./controllers_brief.svg">
+
 
 ![fggffg](./customer-dependencies.svg)
 
